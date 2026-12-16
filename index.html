@@ -14,7 +14,7 @@
  <meta name="twitter:title" content="마포 노래방 예약 견적 비교 | 기본료·추가금·예약금 확인">
  <meta name="twitter:description" content="홍대·상수·합정에서 노래방을 예약하기 전 같은 시간과 인원으로 견적을 받아 기본료, 필수 추가금, 연장료, 예약금 차감을 확인하세요.">
  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"마포 노래방 예약 견적 비교 | 기본료·추가금·예약금 확인","url":"https://shirts-mapo-star.xyz/","author":{"@type":"Person","name":"루미노스"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://shirts-mapo-star.xyz/"}]},"description":"홍대·상수·합정에서 노래방을 예약하기 전 같은 시간과 인원으로 견적을 받아 기본료, 필수 추가금, 연장료, 예약금 차감을 확인하세요."}</script>
- <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"마포 노래방을 처음 이용할 때 가장 먼저 확인해야 할 사항은?","acceptedAnswer":{"@type":"Answer","text":"노래방 운영 시간과 예약 가능 여부를 먼저 확인해야 합니다. 특히 피크 타임 사전 예약이 가능한지 실제 선택처에 가능 여부를 미리 문의하고, 입장 전 이용 규칙을 확인하는 것이 좋습니다."}},{"@type":"Question","name":"노래방 선택 시 인원수와 목적에 따라 어떤 기준을 적용해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"소규모 모임이면 방 크기와 방음 수준을, 대규모 파티라면 부대시설(음료, 간식)과 추가 요금 정책을 비교해보세요. 목적(연습 vs 파티)마다 적합한 옵션이 다릅니다."}},{"@type":"Question","name":"노래방 이용 시 비용을 절감할 수 있는 팁이 있나요?","acceptedAnswer":{"@type":"Answer","text":"시간대별 할인 프로모션이나 멤버십 혜택, 사전 결제 쿠폰 제도가 있는지 실제 선택처에 가능 여부를 사전에 문의해 확인하는 것이 좋습니다."}},{"@type":"Question","name":"노래방 내부 환경(청결, 음향)은 어떻게 확인할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"예약 전 후기와 사진을 확인하고, 직접 방문했을 경우 입구에서 청결 상태와 음향 장비 운영 여부를 눈으로 확인하세요. 문의 전 전화 상담도 좋은 방법입니다."}}]}</script>
+ <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"참석자가 줄면 얼마를 다시 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"방당 고정 요금이면 한 사람이 빠져도 총액은 같을 수 있습니다. 예시 B의 총액이 그대로라면 세 명은 각 24,000원씩 냅니다. 인당 주문이나 방 크기가 달라지면 견적부터 다시 받으세요."}},{"@type":"Question","name":"30분보다 짧게 연장하면 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"“10분만 더 써도 30분 요금을 내나요?”라고 물어보세요. 30분 단위로만 결제한다면 예시 B에서 10분을 더 써도 18,000원이 붙습니다."}},{"@type":"Question","name":"방을 바로 쓸 수 없다면 무엇을 물어보나요?","acceptedAnswer":{"@type":"Answer","text":"입실 직후 청소나 환기가 필요하면 정리가 끝날 때까지 이용 시간이 흐르는지 확인하세요. 마이크 문제로 다른 방으로 옮길 때는 요금 차액과 남은 시간을 먼저 확인하세요."}}]}</script>
  <style>
  :root{
  --primary:#1a1a1a;
@@ -135,7 +135,8 @@
  .k-hero-9trg ul{flex-direction:column; gap:12px;}
  .k-item-w3yo.hero{padding:80px 0;}
  }
- </style>
+  #compare td:not(:first-child),#compare th:not(:first-child){text-align:right;white-space:nowrap}
+</style>
   <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <style data-post-index-reader-style="true">
 div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
@@ -143,6 +144,10 @@ div[data-post-index-navigation="true"] a { display:inline-flex !important; visib
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
 :where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
+/* legacy-mobile-mono-table-wrap */
+@media (max-width:768px) {
+  .t-item-wq0o table th, .t-item-wq0o table td { overflow-wrap:anywhere; }
+}
 </style></head>
 <body><div data-post-index-navigation="true" aria-label="글 목록 안내"><a href="posts.html">글 목록</a></div>
 <header>
@@ -153,7 +158,6 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
  <li style="order:1"><a href="#checklist">이용 전 체크리스트</a></li>
  <li style="order:2"><a href="#faq">FAQ</a></li>
  </ul>
- <div class="hamburger" onclick="document.querySelector('nav ul').classList.toggle('open')">☰</div>
  </nav>
 </header>
 
@@ -164,55 +168,103 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 
 <section id="compare" class="t-item-wq0o">
  <h2>같은 예약 조건으로 견적을 받으세요</h2>
- <p>마포에서 노래방 두 곳의 가격을 비교할 때는 날짜, 입실·퇴실 시각, 인원을 먼저 고정합니다. 예약할 방이 방당 요금인지 인원당 요금인지 확인하고, 코인 방식이라면 곡당 금액이나 이용권에 포함된 곡 수를 따로 적습니다. 홍대입구·상수·합정 일대에서 일행이 따로 모인다면 상호와 지도에 표시된 주소를 함께 공유합니다. <a href="https://korean.visitseoul.net/editorspicks/5Must-VisitSpotsinHongdae%E2%80%93SangsuThatHittheSpot/KONx61rp3">서울관광재단의 홍대·상수 일대 안내</a></p>
+<p>날짜와 입실·퇴실 시각, 인원을 정하고 비교할 두 매장에 같은 조건을 보냅니다. 방당 요금이라면 <a href="about.html">일행이 한 방에 앉을 수 있는지</a> 먼저 물어보세요. 두 방으로 나뉘면 방마다 붙는 비용도 두 번 낼 수 있습니다.</p>
+
  <h2>예약 전에 보낼 문의 문장</h2>
  <blockquote>○월 ○일 ○시부터 ○시까지 ○명이 이용합니다. 예약할 방의 기본 이용료와 그 요금에 포함된 시간, 필수 주문, 현장에서 별도로 낼 금액을 알려주세요. 연장 요금은 몇 분 단위로 붙고, 예약금을 먼저 내면 현장 결제액에서 차감되나요?</blockquote>
+
  <h2>한 줄씩 기록해 최종 결제액을 비교하세요</h2>
  <dl>
   <dt><strong>기본 이용료</strong></dt><dd>정해 둔 인원과 시간에 적용된다는 답을 받은 금액을 적습니다.</dd>
   <dt><strong>필수 추가금</strong></dt><dd>필수 주문이나 별도 룸 비용의 합계입니다. 원하는 사람만 주문하는 항목은 따로 적습니다.</dd>
   <dt><strong>연장과 변경</strong></dt><dd>예정한 시간에 연장이 필요하면 연장 단위와 추가 요금을 반영합니다. 인원이 바뀔 때 요금·예약금이 달라지는지도 확인합니다.</dd>
  </dl>
- <p><strong>비교할 금액</strong>은 기본 이용료, 필수 추가금, 예정된 연장료를 합한 값입니다. 예약금이 총액에 포함되면 결제 시점만 달라지므로 다시 더하지 않습니다. 금액이나 포함 여부에 답을 받지 못한 칸은 ‘미확인’으로 남깁니다.</p>
- <p>메모 예시 <code>매장·답변 날짜 / 인원·입퇴실 / 기본료 / 필수 추가금 / 연장료 / 예약금 차감 / 최종 합계</code></p>
+<p>일행이 따로 도착하나요? <a href="posts/compare-002-1ra7sjf.html">이용 시간이 언제부터 줄어드는지</a> 물어보세요. 먼저 도착한 사람이 입실하는 순간부터라면 늦게 오는 사람을 기다리는 시간도 요금에 들어갑니다.</p>
+ <p><strong>비교할 금액</strong>은 기본 이용료, 필수 추가금, 예정된 연장료를 합한 값입니다. 예약금이 총액에서 차감되는 조건이면 결제 시점만 달라지므로 다시 더하지 않습니다. 금액이나 포함 여부에 답을 받지 못한 칸은 ‘미확인’으로 남깁니다.</p>
+ <p>메모 예시 <code>매장·답변 날짜 / 인원·입퇴실 / 기본 이용료 / 필수 추가금 / 연장료 / 예약금 차감 / 최종 합계</code></p>
+
+<h2>기본료가 14,000원 싼데 왜 총액은 더 비쌀까요?</h2>
+<p>계산을 위한 가상 견적입니다. 실제 마포 매장의 가격이 아닙니다.</p>
+<p>네 명이 저녁 8시부터 10시 30분까지 한 방을 쓰고, 예약금은 총액에서 차감한다고 가정합니다.</p>
+<table style="font-size:clamp(14px,3vw,16px);font-variant-numeric:tabular-nums">
+  <thead>
+   <tr>
+    <th scope="col">비교 항목</th>
+<th scope="col">A</th>
+<th scope="col">B</th>
+
+   </tr>
+  </thead>
+  <tbody>
+   <tr>
+    <td>① 기본 이용료 (2시간 포함)</td>
+    <td>40,000원</td>
+    <td>54,000원</td>
+
+   </tr>
+   <tr>
+    <td>② 필수 추가금 (필수 주문 등)</td>
+    <td>25,000원</td>
+    <td>0원</td>
+
+   </tr>
+   <tr>
+    <td>③ 예정 연장료 (30분 1단위)</td>
+    <td>15,000원</td>
+    <td>18,000원</td>
+
+   </tr>
+   <tr>
+    <td><strong>필수비용 총액 (①+②+③)</strong></td>
+    <td><strong>80,000원</strong></td>
+    <td><strong>72,000원</strong></td>
+
+   </tr>
+   <tr>
+    <td>1인당 부담액 (4명 균등 분담)</td>
+    <td>20,000원</td>
+    <td>18,000원</td>
+
+   </tr>
+   <tr>
+    <td>사전 결제 예약금 (차감 조건)</td>
+    <td>20,000원</td>
+    <td>30,000원</td>
+
+   </tr>
+   <tr>
+    <td><strong>예약금 차감 후 현장 결제액</strong></td>
+    <td><strong>60,000원</strong></td>
+    <td><strong>42,000원</strong></td>
+
+   </tr>
+   <tr>
+    <td>검산 (예약금 + 현장 결제액)</td>
+    <td>80,000원</td>
+    <td>72,000원</td>
+
+   </tr>
+  </tbody>
+ </table>
+<p>기본료는 A가 14,000원 낮지만 필수 주문과 연장료까지 더하면 B가 8,000원 저렴합니다. 현장 결제액 차이가 18,000원인 이유는 B에 예약금을 10,000원 더 냈기 때문입니다.</p>
+<p>예약금이 돌려받는 보증금이라면 위 계산을 쓰지 마세요. 반환 시점과 조건, 당일 준비할 금액을 따로 물어보세요.</p>
 </section>
 
 <section id="checklist" class="m-grid-z8z9">
- <h2>이용 전 반드시 체크해야 할 항목</h2>
- <p>첫 방문 전 확인해야 할 핵심 체크리스트를 제시합니다. 각 항목은 상황에 따라 가중치를 부여해 우선순위를 정할 수 있습니다.</p>
- <ul>
- <li>① 예약 가능 여부와 사전 결제 옵션</li>
- <li>② 방음 및 음향 장비 최신성</li>
- <li>③ 부대시설(음료, 스낵, 라운지) 제공 여부</li>
- <li>④ 주차·교통 접근성</li>
- <li>⑤ 영업시간 및 연장 비용 정책</li>
- </ul>
+ <div class="r-list-i0jk">
+<h2>입금 전 일행과 정할 일</h2>
+<p><a href="https://korean.visitseoul.net/editorspicks/5Must-VisitSpotsinHongdae%E2%80%93SangsuThatHittheSpot/KONx61rp3">서울관광재단의 홍대·상수 안내</a>로 모일 지역을 정했다면, 일행에게 상호와 주소도 보내세요. <a href="posts/normal-2.html">홍대에서 만날 때는 어느 거리인지</a>, <a href="posts/juice-1.html">공덕역에서는 개찰구 안인지 밖인지</a>까지 정하면 뒤늦게 오는 사람도 찾아오기 쉽습니다.</p><p>늦게 끝나는 모임이라면 <a href="blog.html">귀가 교통편을 확인한 뒤</a> 연장할지를 정하세요. 연장하지 않으면 예시에서 A는 65,000원, B는 54,000원입니다.</p>
 
- <p>위 체크리스트를 기반으로 자신에게 가장 중요한 항목에 별점을 매겨 보세요. 별점이 높은 노래방일수록 여러분의 기대에 부합할 확률이 높습니다.</p>
+ </div>
 </section>
 
 <section id="faq" class="r-list-i0jk">
  <h2>자주 묻는 질문</h2>
- <article class="v-item-nfpo">
- <h3>마포 노래방을 처음 이용할 때 가장 먼저 확인해야 할 사항은?</h3>
- <p>노래방 운영 시간과 예약 가능 여부를 먼저 확인해야 합니다. 특히 피크 타임 사전 예약이 가능한지 실제 선택처에 가능 여부를 미리 문의하고, 입장 전 이용 규칙을 확인하는 것이 좋습니다.</p>
- </article>
- <article class="v-item-nfpo">
- <h3>노래방 선택 시 인원수와 목적에 따라 어떤 기준을 적용해야 하나요?</h3>
- <p>소규모 모임이면 방 크기와 방음 수준을, 대규모 파티라면 부대시설(음료, 간식)과 추가 요금 정책을 비교해보세요. 목적(연습 vs 파티)마다 적합한 옵션이 다릅니다.</p>
- </article>
- <article class="v-item-nfpo">
- <h3>노래방 이용 시 비용을 절감할 수 있는 팁이 있나요?</h3>
- <p>시간대별 할인 프로모션이나 멤버십 혜택, 사전 결제 쿠폰 제도가 있는지 실제 선택처에 가능 여부를 사전에 문의해 확인하는 것이 좋습니다.</p>
- </article>
- <article class="v-item-nfpo">
- <h3>노래방 내부 환경(청결, 음향)은 어떻게 확인할 수 있나요?</h3>
- <p>예약 전 후기와 사진을 확인하고, 직접 방문했을 경우 입구에서 청결 상태와 음향 장비 운영 여부를 눈으로 확인하세요. 문의 전 전화 상담도 좋은 방법입니다.</p>
- </article>
-</section>
+<article class="v-item-nfpo"><h3>참석자가 줄면 얼마를 다시 계산하나요?</h3><p>방당 고정 요금이면 한 사람이 빠져도 총액은 같을 수 있습니다. 예시 B의 총액이 그대로라면 세 명은 각 24,000원씩 냅니다. 인당 주문이나 방 크기가 달라지면 견적부터 다시 받으세요.</p></article>
+<article class="v-item-nfpo"><h3>30분보다 짧게 연장하면 어떻게 되나요?</h3><p>“10분만 더 써도 30분 요금을 내나요?”라고 물어보세요. 30분 단위로만 결제한다면 예시 B에서 10분을 더 써도 18,000원이 붙습니다.</p></article>
+<article class="v-item-nfpo"><h3>방을 바로 쓸 수 없다면 무엇을 물어보나요?</h3><p><a href="posts/qa-001-1ra7sjf.html">입실 직후 청소나 환기</a>가 필요하면 정리가 끝날 때까지 이용 시간이 흐르는지 확인하세요. 마이크 문제로 <a href="posts/field_note-002-1qpkcww.html">다른 방으로 옮길 때</a>는 요금 차액과 남은 시간을 먼저 확인하세요.</p></article>
 
-<!-- cache_id:1a2b3c4d5e6f -->
-<div class="cache-marker" style="opacity:0;height:0;overflow:hidden">abcdef12</div>
+</section>
 
 <footer>
  <section class="author-bio">
