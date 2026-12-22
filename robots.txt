@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://shirts-mapo-star.xyz/sitemap.xml
-Sitemap: https://shirts-mapo-star.xyz/sitemap-pages.xml
 Sitemap: https://shirts-mapo-star.xyz/sitemap-index.xml
+
+Sitemap: https://shirts-mapo-star.xyz/sitemap-pages.xml
